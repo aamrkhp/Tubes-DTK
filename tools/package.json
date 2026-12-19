@@ -1,0 +1,13 @@
+{
+  "name": "stepper-pi-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development-only software simulator of the ESP32 firmware protocol (not used on the device).",
+  "main": "simulator.js",
+  "scripts": {
+    "start": "node simulator.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

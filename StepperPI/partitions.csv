@@ -1,0 +1,11 @@
+# Custom partition table for ESP32 DevKit V1 (4 MB flash)
+# app0 is ~1.94 MB, the LittleFS partition holds the web dashboard
+# (~0.5 MB used of 2 MB). The filesystem partition is labelled "spiffs"
+# on purpose: Arduino-ESP32 2.0.x LittleFS.begin() looks the partition up by
+# the label "spiffs" by default, while PlatformIO's uploadfs only cares about
+# the data/spiffs subtype.
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x1F0000,
+spiffs,   data, spiffs,  0x200000, 0x200000,

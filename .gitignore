@@ -1,0 +1,10 @@
+# PlatformIO build artifacts and downloaded libraries
+StepperPI/.pio/
+
+# Node dependencies for the development-only simulator
+tools/node_modules/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
