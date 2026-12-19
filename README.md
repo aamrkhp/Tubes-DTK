@@ -10,11 +10,11 @@ Dashboard web industri (dark mode) + firmware ESP32 untuk kontrol posisi tertutu
 
 **Tampilan ATAS**
 
-<img width="1920" height="1080" alt="Screenshot From 2026-12-19 19-20-40" src="https://github.com/user-attachments/assets/43e4c482-3abd-4f1f-8b47-e22304537f13" />
+<img width="1920" height="1080" alt="Screenshot From 2026-12-19 19-47-57" src="https://github.com/user-attachments/assets/24bd83ed-7a29-4e41-a531-367e629659cf" />
 
 **Tampilan BAWAH**
 
-<img width="1920" height="1080" alt="Screenshot From 2026-12-19 19-20-44" src="https://github.com/user-attachments/assets/f46a5118-648c-4793-95d6-cad70f965ad9" />
+<img width="1920" height="1080" alt="Screenshot From 2026-12-19 19-47-59" src="https://github.com/user-attachments/assets/e1f245ac-5c30-464d-bfed-03bd39833238" />
 
 
 ## Mulai dari sini
