@@ -16,7 +16,7 @@ Repository ini berisi dashboard web, firmware ESP32, dokumentasi hardware/protok
 
 Untuk mencoba UI tanpa board, dari root repository jalankan `cd tools && npm ci && npm start`, lalu buka `http://localhost:8080/`. Simulator ini hanya untuk demo/pengembangan dan tidak mengendalikan hardware nyata. Untuk upload ke ESP32 dan catatan keselamatan, lanjut ke [instalasi firmware](#4-instalasi--upload-firmware).
 
-> **Status pengujian (jujur, tanpa klaim palsu)**
+> **Status pengujian**
 >
 > | Lapisan | Status |
 > |---|---|
