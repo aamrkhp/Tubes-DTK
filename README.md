@@ -6,9 +6,21 @@ Dashboard web industri (dark mode) + firmware ESP32 untuk kontrol posisi tertutu
 - **Firmware**: satu source yang bisa di-upload lewat **Arduino IDE** (paling mudah — dashboard sudah tertanam di firmware, sekali klik Upload) **atau PlatformIO** (folder `StepperPI/`), ESP32 DevKit V1, kontrol PI periode tetap 100 Hz, WebSocket server port 81, HTTP server port 80.
 - **Protokol**: satu protokol JSON untuk semua perintah dan telemetri — lihat [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
+**Screenshoot** :
+
+**Tampilan ATAS**
+
+<img width="1920" height="1080" alt="Screenshot From 2026-12-19 19-20-40" src="https://github.com/user-attachments/assets/43e4c482-3abd-4f1f-8b47-e22304537f13" />
+
+**Tampilan BAWAH**
+
+<img width="1920" height="1080" alt="Screenshot From 2026-12-19 19-20-44" src="https://github.com/user-attachments/assets/f46a5118-648c-4793-95d6-cad70f965ad9" />
+
+
 ## Mulai dari sini
 
 Repository ini berisi dashboard web, firmware ESP32, dokumentasi hardware/protokol, dan tes logika. Untuk menemukan bagian utama:
+
 
 - [Dashboard web](web/index.html) — kontrol posisi, monitoring, grafik, konfigurasi PI, kalibrasi, dan event log.
 - [Firmware ESP32](StepperPI/StepperPI.ino) — buka di Arduino IDE; konfigurasi Wi-Fi dan pin ada di [StepperPI/config.h](StepperPI/config.h).
